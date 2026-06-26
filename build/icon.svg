@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" ry="224" fill="url(#bg)"/>
+  <!-- top-left finder -->
+  <rect x="192" y="192" width="224" height="224" rx="32" fill="#ffffff"/>
+  <rect x="256" y="256" width="96" height="96" rx="12" fill="#4f46e5"/>
+  <!-- top-right finder -->
+  <rect x="608" y="192" width="224" height="224" rx="32" fill="#ffffff"/>
+  <rect x="672" y="256" width="96" height="96" rx="12" fill="#4f46e5"/>
+  <!-- bottom-left finder -->
+  <rect x="192" y="608" width="224" height="224" rx="32" fill="#ffffff"/>
+  <rect x="256" y="672" width="96" height="96" rx="12" fill="#4f46e5"/>
+  <!-- data modules -->
+  <rect x="480" y="256" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="576" y="352" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="480" y="448" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="672" y="480" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="576" y="576" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="480" y="672" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="672" y="672" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="768" y="576" width="64" height="64" rx="8" fill="#ffffff"/>
+  <rect x="768" y="768" width="64" height="64" rx="8" fill="#ffffff"/>
+</svg>
