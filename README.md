@@ -1,5 +1,7 @@
 # QRgen
 
+CODL · Student Tools — Turn Excel reg numbers into print-ready A4 QR labels (8 per sheet, cut & go).
+
 Bulk student QR code label generator. Upload an Excel file with registration numbers (and optional names), verify the count, and download a print-ready A4 PDF with 8 cut-out labels per sheet.
 
 ## Excel format
