@@ -6,6 +6,8 @@ CODL · Student Tools
 
 Turn an Excel list of student registration numbers into print-ready A4 QR label sheets — 8 labels per page, ready to cut out and use.
 
+**Use it in the browser (no install):** [https://kaveesl.github.io/QRgen/](https://kaveesl.github.io/QRgen/)
+
 ---
 
 ## What is QRgen?
@@ -116,6 +118,31 @@ QRgen is a **100% client-side** application:
 - No internet connection required after the app is installed
 - Files are processed entirely on your computer
 - Nothing is stored between sessions
+
+---
+
+## Hosted web app
+
+QRgen is a static site (everything runs in the browser). It can be hosted on GitHub Pages or Netlify.
+
+### GitHub Pages
+
+After this repo is on GitHub:
+
+1. Merge to `main` (the **Deploy GitHub Pages** workflow builds and publishes automatically).
+2. In the GitHub repo: **Settings → Pages → Source → GitHub Actions**.
+3. Open **[https://kaveesl.github.io/QRgen/](https://kaveesl.github.io/QRgen/)**.
+
+You can also trigger a deploy from the **Actions** tab with **Run workflow**.
+
+### Netlify
+
+```bash
+npm install
+npm run deploy
+```
+
+Or connect the GitHub repo in the [Netlify dashboard](https://app.netlify.com) — `netlify.toml` already sets the build command and publish folder.
 
 ---
 
@@ -231,6 +258,7 @@ QRgen/
 |---------|-------------|
 | `npm run dev` | Start development server |
 | `npm run build` | Build for production |
+| `npm run deploy` | Build and publish the web app (Netlify) |
 | `npm run desktop` | Build and open in Electron (dev) |
 | `npm run pack:mac` | Build macOS `.dmg` installer |
 | `npm run pack:win` | Build Windows `.exe` installer |
