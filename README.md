@@ -6,7 +6,7 @@ CODL · Student Tools
 
 Turn an Excel list of student registration numbers into print-ready A4 QR label sheets — 8 labels per page, ready to cut out and use.
 
-**Use it in the browser (no install):** [https://kaveesl.github.io/QRgen/](https://kaveesl.github.io/QRgen/)
+After GitHub Pages is enabled, the web app is at **[https://kaveesl.github.io/QRgen/](https://kaveesl.github.io/QRgen/)**.
 
 ---
 
@@ -127,10 +127,8 @@ QRgen is a static site (everything runs in the browser). It can be hosted on Git
 
 ### GitHub Pages
 
-After this repo is on GitHub:
-
-1. Merge to `main` (the **Deploy GitHub Pages** workflow builds and publishes automatically).
-2. In the GitHub repo: **Settings → Pages → Source → GitHub Actions**.
+1. Merge this hosting branch to `main` (the **Deploy GitHub Pages** workflow builds and publishes automatically).
+2. In the GitHub repo: **Settings → Pages → Source → GitHub Actions** (needed once).
 3. Open **[https://kaveesl.github.io/QRgen/](https://kaveesl.github.io/QRgen/)**.
 
 You can also trigger a deploy from the **Actions** tab with **Run workflow**.
